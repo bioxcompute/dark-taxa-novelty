@@ -14,6 +14,7 @@ url: "https://github.com/bioxcompute/dark-taxa-novelty"
 keywords:
   - environmental DNA
   - novelty detection
+  - 16S rRNA
   - 18S rRNA
   - open-set recognition
   - benchmark
