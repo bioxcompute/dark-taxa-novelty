@@ -126,5 +126,5 @@ second version is ever needed it will sit beside this one, not replace it.
 
 ---
 
-Built by [BioX](https://bioxcompute.com). Code:
+Built by [Silent Operon](https://bioxcompute.com). Code:
 [github.com/bioxcompute/eh14x](https://github.com/bioxcompute/eh14x)
