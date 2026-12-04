@@ -10,7 +10,7 @@ authors:
 version: "1.0"
 date-released: "2026-09-22"
 license: CC-BY-4.0
-url: "https://github.com/bioxcompute/dark-taxa-novelty"
+url: "https://github.com/silentoperon/dark-taxa-novelty"
 keywords:
   - environmental DNA
   - novelty detection

@@ -127,4 +127,4 @@ second version is ever needed it will sit beside this one, not replace it.
 ---
 
 Built by [Silent Operon](https://bioxcompute.com). Code:
-[github.com/bioxcompute/eh14x](https://github.com/bioxcompute/eh14x)
+[github.com/silentoperon/eh14x](https://github.com/silentoperon/eh14x)
