@@ -94,8 +94,8 @@ it the other way if you want to see that for yourself.
 
 An earlier version of this file said 0.755 for this baseline and put the centroid
 choice at "about 0.09". Neither survived being measured on the published files.
-The number was close to the 512-base crop and the 0.09 was three times too large,
-so this paragraph is here instead of a quiet edit.
+The number was close to the 512-base crop and the 0.09 was three times too large.
+Both are corrected above.
 
 ## How the split was made
 
