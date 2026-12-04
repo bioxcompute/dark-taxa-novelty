@@ -36,7 +36,7 @@ a number measured today still means something next year.
 | `reference.fasta` | 960 sequences, 16 from each of 60 reference groups |
 | `reference.groups` | the group label for each, one per line, same order |
 | `known.fasta` | 400 queries from those same groups, not in the reference set |
-| `novel.fasta` | 400 queries from 40 taxa held out entirely |
+| `novel.fasta` | 400 queries from 35 of the 40 held-out taxa |
 | `benchmark.json` | the held-out taxa, the counts, and the exact split |
 | `baseline.py` | the baseline below, in one file, numpy and nothing else |
 
@@ -107,6 +107,13 @@ The forty held-out taxa are listed in `benchmark.json`. They were chosen by seed
 from the groups with between 30 and 4,000 records, so every one has enough
 sequences to measure with and none is so large that holding it out reshapes the
 rest.
+
+Forty are held out of the reference set; the 400 novel queries were then drawn
+from them and landed on 35. Five contributed none at all - AKIW781,
+Acanthocephala, Acidaminobacteraceae, Mollicutes and Pelagophyceae:plas - and
+seven are represented by a single sequence. Count the `group=` labels in
+`novel.fasta` and you get 35, not 40. This paragraph is the correction; the
+files themselves are frozen and unchanged.
 
 ## Sources and licence
 
